@@ -1,14 +1,142 @@
-<!doctype html><html lang="en"><head><title>Genius Publication</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>
-:root{--bg:#f7f7fb;--fg:#1c1d26;--muted:#5d6075;--line:#dcdcea;--accent:#5b3fd6}
-@media(prefers-color-scheme:dark){:root{--bg:#12131a;--fg:#e8e8f2;--muted:#a2a4bb;--line:#2a2c3a;--accent:#a493ff}}
-body{background:var(--bg);color:var(--fg);font:16px/1.65 "Segoe UI",system-ui,sans-serif;margin:0;padding:48px 16px 64px}
-main{max-width:680px;margin:0 auto;display:grid;gap:22px}header{border-bottom:1px solid var(--line);padding-bottom:16px}
-.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600}
-h1{font-size:30px;margin:4px 0}h2{font-size:19px;margin:0}p,ul{margin:6px 0}.meta{color:var(--muted);font-size:14px}
-a{color:var(--accent)}hr{border:0;border-top:1px solid var(--line);width:100%}</style></head><body><main>
-<header><div class="eyebrow">Genius Publication</div><h1>Genius Publication</h1>
-<p>A personal desktop tool that prepares short vertical videos and publishes them, at scheduled times, to its owner's own YouTube, Instagram and TikTok accounts.</p>
-<p class="meta">Logiciel personnel qui prépare de courtes vidéos verticales et les publie, aux horaires choisis, sur les propres comptes YouTube, Instagram et TikTok de son propriétaire.</p></header>
-<ul><li><a href="terms.html">Terms of Service / Conditions d'utilisation</a></li><li><a href="privacy.html">Privacy Policy / Politique de confidentialité</a></li></ul>
-<p class="meta">Contact : TikTok <b>@leonidaclipsgtafr75</b> / Instagram <b>@leonidaclipsfr</b></p>
-</main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Genius Publication · Turn long videos into ready-to-post shorts</title>
+<meta name="description" content="Genius Publication is a desktop app that finds the best moments of a long video, turns them into vertical shorts with captions, and schedules them on YouTube Shorts, TikTok and Instagram Reels.">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./"><img src="icon.png" alt="Genius Publication logo">Genius Publication</a>
+  <nav class="nav">
+    <a href="#features">Features</a><a href="#how">How it works</a><a href="#tiktok">TikTok</a>
+    <a href="#analytics">Analytics</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+  </nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <div class="eyebrow">Desktop app for short-form creators</div>
+    <h1>Turn long videos into ready-to-post vertical shorts.</h1>
+    <p class="lead">Genius Publication finds the strongest moments of a long video, reframes them in 9:16, adds captions, and schedules them on YouTube Shorts, TikTok and Instagram Reels — from one calendar, on your own computer.</p>
+    <div class="btns"><a class="btn primary" href="#how">See how it works</a><a class="btn ghost" href="#tiktok">TikTok integration</a></div>
+  </div>
+  <div class="mock" aria-label="Illustration of the Genius Publication calendar">
+    <div class="bar"><i></i><i></i><i></i></div>
+    <b>Calendar · this week</b>
+    <div class="mrow"><span class="chip yt">YT</span> Behind the scenes, part 1<span class="t">Mon 12:00</span></div>
+    <div class="mrow"><span class="chip tt">TT</span> Behind the scenes, part 1<span class="t">Mon 12:00</span></div>
+    <div class="mrow"><span class="chip yt">YT</span> The 3 tips everybody misses<span class="t">Tue 18:00</span></div>
+    <div class="mrow"><span class="chip tt">TT</span> The 3 tips everybody misses<span class="t">Tue 18:00</span></div>
+    <div class="mrow"><span class="chip ig">IG</span> Q&amp;A highlights<span class="t">Wed 19:00</span></div>
+  </div>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <div class="eyebrow">Features</div>
+  <h2>Everything between a long video and a published short</h2>
+  <p class="muted">Each step runs on your computer; you review and approve every clip before it goes out.</p>
+  <div class="grid">
+    <div class="card"><div class="ic">✂️</div><h3>Best-moment detection</h3><p class="muted">Speech transcription and scene detection find self-contained passages with a strong hook, then rank them with a virality score.</p></div>
+    <div class="card"><div class="ic">📱</div><h3>Vertical reframing</h3><p class="muted">Automatic 9:16 framing that follows the subject, keeps wide shots readable, and places a streamer's webcam above the gameplay.</p></div>
+    <div class="card"><div class="ic">💬</div><h3>Animated captions</h3><p class="muted">Word-by-word captions and an on-screen hook, with silences removed so the clip keeps its pace.</p></div>
+    <div class="card"><div class="ic">🗓️</div><h3>Multi-platform calendar</h3><p class="muted">Drag a clip onto a slot. Suggested posting times learn from your own results, per platform and per account.</p></div>
+    <div class="card"><div class="ic">#️⃣</div><h3>Captions and hashtags per niche</h3><p class="muted">Each niche has its own hashtags and target accounts, so every video reaches the right community.</p></div>
+    <div class="card"><div class="ic">📊</div><h3>Analytics</h3><p class="muted">Views, likes, followers and estimated earnings for every account, refreshed every six hours.</p></div>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="eyebrow">How it works</div>
+  <h2>From a long video to a scheduled short in four steps</h2>
+  <div class="steps">
+    <div class="card"><h3>Add a video</h3><p class="muted">Paste the address of your own video or pick a file. Choose its niche.</p></div>
+    <div class="card"><h3>Review the clips</h3><p class="muted">Preview each proposed short, edit its title, hook, caption or framing, then approve or reject it.</p></div>
+    <div class="card"><h3>Schedule</h3><p class="muted">Place approved clips in the calendar, or let the app pick the best slot for each connected account.</p></div>
+    <div class="card"><h3>Confirm and publish</h3><p class="muted">Confirm each post and its settings. The app publishes it at the scheduled time and tracks its results.</p></div>
+  </div>
+</div></section>
+
+<section id="tiktok"><div class="wrap split">
+  <div>
+    <div class="eyebrow">TikTok integration</div>
+    <h2>Every TikTok post is reviewed and confirmed by the creator</h2>
+    <p class="muted">Genius Publication uses Login with TikTok and the Content Posting API to publish to the creator's own account. Before any video is sent, the creator opens a confirmation screen for that specific post:</p>
+    <ul class="checks">
+      <li>The TikTok account that will receive the post is shown, with its nickname and avatar.</li>
+      <li>A preview of the video and an editable caption with its hashtags.</li>
+      <li>Visibility is chosen manually from the options the account allows — no default value.</li>
+      <li>Comments, Duet and Stitch are off until the creator turns them on, and greyed out when disabled on the account.</li>
+      <li>Commercial content disclosure (Your brand / Branded content) with TikTok's labels and policies.</li>
+      <li>TikTok's Music Usage Confirmation is displayed before posting. Nothing is uploaded before the creator confirms.</li>
+    </ul>
+  </div>
+  <div class="mock" aria-label="Illustration of the TikTok confirmation screen">
+    <div class="bar"><i></i><i></i><i></i></div>
+    <b>Post to TikTok</b><span class="muted"> · @your_account</span>
+    <div class="field">Caption and hashtags (editable)</div>
+    <div style="font-size:14px">Who can view this video?</div>
+    <div class="field">Select…</div>
+    <div class="check"><b></b> Allow comments</div>
+    <div class="check"><b></b> Allow Duet</div>
+    <div class="check"><b></b> Allow Stitch</div>
+    <div class="check"><b></b> Content disclosure</div>
+    <div class="muted" style="font-size:13px;margin-top:8px">By posting, you agree to TikTok's Music Usage Confirmation.</div>
+    <span class="mbtn">Confirm post</span>
+  </div>
+</div></section>
+
+<section id="analytics"><div class="wrap split">
+  <div class="mock" aria-label="Illustration of the analytics page">
+    <div class="bar"><i></i><i></i><i></i></div>
+    <div class="tiles">
+      <div class="tile"><span>Views</span><b>57.7k</b></div>
+      <div class="tile"><span>Likes</span><b>1.3k</b></div>
+      <div class="tile"><span>Posts</span><b>149</b></div>
+    </div>
+    <div class="spark"></div>
+  </div>
+  <div>
+    <div class="eyebrow">Analytics</div>
+    <h2>Know what works, and post at the right time</h2>
+    <p class="muted">Genius Publication reads the view and like counts of the creator's own videos to compare platforms, follow subscriber growth and estimate earnings. These results also refine the virality score and the suggested posting times.</p>
+  </div>
+</div></section>
+
+<section id="privacy"><div class="wrap">
+  <div class="eyebrow">Privacy and security</div>
+  <h2>Your data stays on your computer</h2>
+  <div class="grid">
+    <div class="card"><h3>Local by design</h3><p class="muted">Videos, captions, schedules and statistics are stored on the creator's computer. There is no Genius Publication server.</p></div>
+    <div class="card"><h3>Encrypted tokens</h3><p class="muted">Platform access tokens are encrypted by Windows and only used to talk directly to each platform's official API.</p></div>
+    <div class="card"><h3>Revocable at any time</h3><p class="muted">Disconnect an account in the app, or revoke access from the platform's settings, and access stops immediately.</p></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="eyebrow">FAQ</div>
+  <h2>Questions</h2>
+  <details><summary>Which platforms are supported?</summary><p>YouTube Shorts, TikTok and Instagram Reels, through their official APIs.</p></details>
+  <details><summary>Does Genius Publication post without my approval?</summary><p>No. Clips are published only after you approve them, and every TikTok post requires your confirmation of its visibility and settings on the confirmation screen.</p></details>
+  <details><summary>Where does it run?</summary><p>On a Windows computer. Processing (transcription, reframing, rendering) happens locally.</p></details>
+  <details><summary>Can I use it for videos from other creators?</summary><p>Only with their permission. Each source records its rights status, publishing is blocked for third-party videos without a recorded agreement, and the original creator is credited in the caption.</p></details>
+  <details><summary>How do I remove access to my accounts?</summary><p>Click the × next to the account in Settings, or revoke Genius Publication from the security settings of YouTube, TikTok or Instagram.</p></details>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="eyebrow">Contact</div>
+  <h2>Get in touch</h2>
+  <p class="muted">Send a direct message on TikTok to <b>@leonidaclipsgtafr75</b> or on Instagram to <b>@leonidaclipsfr</b>. Questions about data: see the <a href="privacy.html">Privacy Policy</a>.</p>
+</div></section>
+
+<footer><div class="wrap">
+  <a class="brand" href="./"><img src="icon.png" alt="" width="24" height="24">Genius Publication</a>
+  <span>© 2026</span>
+  <div class="links"><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="#contact">Contact</a></div>
+</div></footer>
+</body>
+</html>
